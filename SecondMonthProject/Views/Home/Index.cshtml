@@ -1,0 +1,40 @@
+﻿@model List<Product>
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://docs.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+<div class="row">
+    <div class="col-12">
+        <table class="table table-bordered table-striped">
+            <thead>
+                <tr>
+                    <td>Id</td>
+                    <td>Name</td>
+                    <td>UnitPrice</td>
+                    <td>CreationDate</td>
+                    <td>IsInStock</td>
+                    <td>DiscountRate</td>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var product in Model)
+                {
+                    <tr>
+                        <th>@product.Id</th>
+                        <th>@product.Name</th>
+                        <th>@product.UnitPrice</th>
+                        <th>@product.CreationDate</th>
+                        <th>@product.IsInStock</th>
+                        <th>@product.DiscountRate</th>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
